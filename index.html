@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let obj={
+            id:100,
+            skills:["java","web","sql"],
+            data:function name()
+            {
+                console.log(this);
+            },
+            data1:()=>{
+                console.log(this);
+
+            }
+        }
+        obj.data();
+        obj.data1();
+        obj.skills.map((x)=>{
+            console.log(x);
+        })
+        //object destructuring
+        let obj1={
+            backend:{
+                frontend:{
+                    course:"javascript",
+                }
+            }
+        }
+        let{course}=obj1.backend.frontend;
+        console.log(course);
+
+        //immutable or object dereferencing
+        let a=100;
+        let b=a;
+        console.log(a,b);
+        a=400;
+        console.log(a,b);
+
+        //mutable or object referencing
+        let r={
+            id:100,
+            name:"abc"
+        }
+        let s=r;
+        console.log(s,r);
+        s.name="Hritick";
+        console.log(r,s);
+        
+        
+        
+        
+    </script>
+</body>
+</html>
